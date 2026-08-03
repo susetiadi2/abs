@@ -1,6 +1,6 @@
 // KONFIGURASI SPREADSHEET
-const SPREADSHEET_ID = 'ubah id nya';
-const PARENT_FOLDER_ID = 'ubah id nya';
+const SPREADSHEET_ID = '1Ui64xU95zPyoK3SKXe_nyubCPa9WPBUWz1QDzYkIjAo';
+const PARENT_FOLDER_ID = '1Qkd2XBxxfR-x27-k_pvfGNug-DwvlYzp';
 
 // Fungsi untuk mendapatkan spreadsheet
 function getSpreadsheet() {
